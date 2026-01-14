@@ -1,13 +1,13 @@
 import { useState } from "react";
-import abdallah from "../assets/Team/abdallah.png";
-import Amina from "../assets/Team/amina.png";
-import Farhan from "../assets/Team/Abdisamad.png";
-import Abdisamad from "../assets/Team/Abdisamad.png";
-import Mohamed from "../assets/Team/mohamed.png";
-import said from "../assets/Team/said.png";
-import yasmin from "../assets/Team/yasmin.png";
-import fleche from "../assets/ICONE/fleche.png";
+import abdallah from "../../assets/Team/abdallah.png";
+import Amina from "../../assets/Team/amina.png";
+import Farhan from "../../assets/Team/Abdisamad.png";
+import Abdisamad from "../../assets/Team/Abdisamad.png";
+import Mohamed from "../../assets/Team/mohamed.png";
+import said from "../../assets/Team/said.png";
+import yasmin from "../../assets/Team/yasmin.png";
 
+import fleche from "../../assets/ICONE/fleche.png";
 const Team_tab = [
    
     { Name: "Amina Houmed", fonction: "Cofondatrice & CEO", image: Amina },

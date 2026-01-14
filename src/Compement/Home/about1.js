@@ -1,8 +1,8 @@
 import { motion, useMotionValue, useTransform } from "framer-motion";
 import { useRef } from "react";
-import image from "../assets/image.png";
-import video from "../assets/video/ssstik.io_@cabinet_incom_1764743216750.mp4";
-import Button from "./asset/Button";
+import image from "../../assets/image.png";
+import video from "../../assets/video/ssstik.io_@cabinet_incom_1764743216750.mp4";
+import Button from "../asset/Button";
 export default function About1() {
   return (
     <section className="mt-24 rounded-b-3xl rounded-t-3xl p-10 bg-white  flex flex-col md:flex-row items-center gap-16 overflow-hidden">

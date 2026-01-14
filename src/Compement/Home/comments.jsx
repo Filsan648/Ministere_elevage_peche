@@ -1,7 +1,7 @@
 import { image } from "framer-motion/client";
 import { comment } from "postcss";
-import prod from "../assets/Service/prod.mp4"
-import PNUD from "../assets/partenaire/PNUD.png"
+import prod from "../../assets/Service/prod.mp4"
+import PNUD from "../../assets/partenaire/PNUD.png"
 const commets1=[
    {
     
@@ -42,14 +42,6 @@ const commets1=[
 function Coments() {
   return (
 
-<div className="min-h-screen w-full relative pt-24  p-10 rounded-b-3xl ">
-  {/* Soft Pastel Dream Gradient */}
-  <div
-    className="absolute inset-0 z-0"
-    style={{
-      background: `linear-gradient(135deg, #F8BBD9 0%, #FDD5B4 25%, #FFF2CC 50%, #E1F5FE 75%, #BBDEFB 100%)`,
-    }}
-  />
  <div className="  " >
          {commets1.map((comment,index)=>{
 
@@ -64,7 +56,7 @@ function Coments() {
 
 
          }) }
-   </div>
+  
 </div>
 
 
